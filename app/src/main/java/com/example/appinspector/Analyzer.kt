@@ -1,4 +1,4 @@
-package com.example.appinspector
+we'repackage com.example.appinspector
 
 import android.app.usage.NetworkStats
 import android.app.usage.NetworkStatsManager
